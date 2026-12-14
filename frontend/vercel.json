@@ -4,7 +4,7 @@
   "rewrites": [
     {
       "source": "/api/(.*)",
-      "destination": "https://shabixtalhaking.sachiya.online:2000/api/$1"
+      "destination": "http://shabixtalhaking.sachiya.online:2000/api/$1"
     }
   ]
 }
