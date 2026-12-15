@@ -3492,3 +3492,79 @@ body {
 @media (max-width: 760px) {
   .auth-intro::after, .auth-card::after, .login-splash::after { font-size: 8px; right: 8px; bottom: 8px; }
 }
+
+
+/* RESPONSIVE REPAIR — keep the rapper sticker decorative, never over the form. */
+.auth-intro::after,
+.auth-card::after,
+.login-splash::after {
+  left: auto !important;
+  top: auto !important;
+  inset: auto 14px 12px auto !important;
+  width: auto !important;
+  height: auto !important;
+  min-width: 0 !important;
+  max-width: calc(100% - 28px) !important;
+  border-radius: 0 !important;
+  white-space: normal !important;
+  line-height: 1.25 !important;
+  z-index: 2 !important;
+}
+
+.auth-wrap,
+.auth-layout,
+.auth-split,
+.auth-intro,
+.auth-mobile-login,
+.auth-mobile-login form,
+.auth-mobile-login .field,
+.auth-input-wrap,
+.auth-input-wrap input { min-width: 0 !important; max-width: 100% !important; box-sizing: border-box !important; }
+.auth-input-wrap input { width: 100% !important; }
+.auth-mobile-login .btn.block { width: 100% !important; max-width: 100% !important; }
+
+@media (max-width: 760px) {
+  .auth-intro::after,
+  .auth-card::after,
+  .login-splash::after {
+    position: static !important;
+    display: block !important;
+    width: fit-content !important;
+    max-width: 100% !important;
+    margin: 18px 0 0 auto !important;
+    padding: 5px 7px !important;
+    transform: none !important;
+    font-size: 8px !important;
+    line-height: 1.35 !important;
+    text-align: right !important;
+  }
+  .auth-intro { overflow: visible !important; }
+  .auth-intro-copy h1 { max-width: 100% !important; overflow-wrap: anywhere !important; }
+  .auth-intro-copy p { max-width: 100% !important; overflow-wrap: anywhere !important; }
+  .auth-intro-brand { max-width: 100% !important; overflow-wrap: anywhere !important; }
+  .auth-mobile-login { padding-bottom: 2px !important; }
+  .auth-extra, .mobile-auth-extra { flex-wrap: wrap !important; text-align: center !important; }
+}
+
+@media (max-width: 420px) {
+  .auth-wrap { padding-left: 10px !important; padding-right: 10px !important; }
+  .auth-layout, .auth-split, .auth-intro { width: 100% !important; }
+  .auth-intro { padding: 18px 14px !important; }
+  .auth-intro-top { gap: 8px !important; }
+  .auth-intro-brand::after { font-size: .82rem !important; letter-spacing: .08em !important; }
+  .auth-intro-copy h1 { font-size: clamp(26px, 8.6vw, 34px) !important; }
+  .auth-input-wrap { min-height: 48px !important; }
+  .auth-input-wrap input { font-size: 16px !important; }
+  .auth-mobile-login .btn.block { min-height: 48px !important; }
+}
+
+@media (max-width: 760px) {
+  /* Prevent dashboard cards, tables, and tool rows from creating page-wide overflow. */
+  .app-shell, .main, .content, .page-content, .card, .panel-shell, .tool-card,
+  .database-card, .chat-panel, .xmessage-compose-card { min-width: 0 !important; max-width: 100% !important; }
+  .page-intro, .section-heading, .panel-head-row, .database-toolbar { min-width: 0 !important; }
+  .page-intro h1, .page-intro h2, .page-intro h3, .section-heading h3,
+  .card h1, .card h2, .card h3, .card p, .tool-card p { overflow-wrap: anywhere !important; }
+  .table-wrap, .database-table-wrap, .logs-list, .conversation-list { max-width: 100% !important; overflow-x: auto !important; }
+  .bottom-navigation { max-width: calc(100vw - 20px) !important; overflow-x: auto !important; }
+}
