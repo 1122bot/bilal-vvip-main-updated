@@ -4,7 +4,7 @@
   "rewrites": [
     {
       "source": "/api/(.*)",
-      "destination": "http://38.253.224.63:4461/api/$1"
+      "destination": "https://sxthackers.lakiyastore.buzz:2002/api/$1"
     }
   ]
 }
