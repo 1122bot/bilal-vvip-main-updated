@@ -3341,3 +3341,154 @@ button, .btn, .sidebar-link, .nav-box, .back-btn, .menu-toggle { touch-action: m
 :root[data-theme="default"] .page-dashboard .bottom-navigation .nav-box .icon { background: rgba(228,189,103,.1); }
 :root[data-theme="default"] .pricing-card.featured { border-color: rgba(255,226,157,.3); box-shadow: 0 0 28px rgba(228,189,103,.1), inset 0 1px 0 rgba(255,240,180,.08); }
 :root[data-theme="default"] .pricing-card .tag { background: rgba(228,189,103,.1); }
+
+/* BILAL VVIP — NEO-BRUTALIST CSS-ONLY OVERRIDES */
+:root {
+  --nb-paper:#f4eed7; --nb-ink:#0d0d0d; --nb-yellow:#ffd60a; --nb-blue:#2b6eff;
+  --nb-green:#00e676; --nb-red:#ff5252; --nb-pink:#ff5c97; --nb-white:#fff;
+  --nb-border:3px solid var(--nb-ink); --nb-shadow:5px 5px 0 var(--nb-ink); --nb-shadow-sm:3px 3px 0 var(--nb-ink);
+  --radius:0px; --radius-sm:0px; --panel-shadow:var(--nb-shadow); --panel-shadow-strong:var(--nb-shadow);
+  --motion-ease:steps(2,end); --motion-fast:90ms; --bg:var(--nb-paper); --bg-elevated:var(--nb-white);
+  --bg-soft:#fff8df; --text:var(--nb-ink); --text-muted:#343434; --text-faint:#5c5c5c; --white:var(--nb-white);
+  --accent:var(--nb-blue); --accent-strong:var(--nb-yellow); --success:var(--nb-green); --warning:var(--nb-yellow);
+  --danger:var(--nb-red); --border:var(--nb-border); --border-hover:var(--nb-ink); --glass:var(--nb-white);
+  --glass-hover:#fff8df; --glass-strong:var(--nb-yellow); --glow-soft:transparent; --glow-focus:transparent;
+}
+html{min-height:100%;background:var(--nb-paper)}
+body,:root[data-theme] body{min-height:100vh;color:var(--nb-ink);font-family:"JetBrains Mono","SFMono-Regular",Consolas,monospace;letter-spacing:0;background-color:var(--nb-paper)!important;background-image:linear-gradient(to right,rgba(13,13,13,.075) 1px,transparent 1px),linear-gradient(to bottom,rgba(13,13,13,.075) 1px,transparent 1px)!important;background-size:28px 28px!important}
+body:before,body:after,.app-shell:after{background:none!important;box-shadow:none!important;opacity:0!important}
+*,*:before,*:after{border-radius:0!important}
+button,input,select,textarea{font:inherit;color:var(--nb-ink)}
+button,.btn,.nav-box,.sidebar-link,.theme-toggle,.menu-toggle,.back-btn,.logout-btn,.message-option,.tool-card,.pairing-code-result button,[role=button]{border:var(--nb-border)!important;border-radius:0!important;box-shadow:var(--nb-shadow-sm)!important;background:var(--nb-white);transition:transform 90ms steps(2,end),box-shadow 90ms steps(2,end),background-color 90ms linear}
+button:hover,.btn:hover,.nav-box:hover,.sidebar-link:hover,.theme-toggle:hover,.menu-toggle:hover,.back-btn:hover,.logout-btn:hover,.message-option:hover,.tool-card:hover,.pairing-code-result button:hover,[role=button]:hover{transform:translate(-1px,-1px);box-shadow:4px 4px 0 var(--nb-ink)!important}
+button:active,.btn:active,.nav-box:active,.sidebar-link:active,.theme-toggle:active,.menu-toggle:active,.back-btn:active,.logout-btn:active,.message-option:active,.pairing-code-result button:active,[role=button]:active{transform:translate(3px,3px)!important;box-shadow:0 0 0 var(--nb-ink)!important}
+button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,a:focus-visible{outline:3px solid var(--nb-blue)!important;outline-offset:3px}
+.app-shell{max-width:1180px;background:transparent!important}
+.sidebar,.topbar,.card,.nav-box,.metric-item,.panel-shell,.theme-menu,.theme-option,.xmessage-compose-card,.logs-surface-card,.tool-card,.system-status-card,.message-option,.pricing-card,.chat-panel,.database-panel,.pairing-card{border:var(--nb-border)!important;background:var(--nb-white)!important;box-shadow:var(--nb-shadow)!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important}
+.sidebar{background:var(--nb-blue)!important;color:var(--nb-white)}
+.sidebar a,.sidebar button,.sidebar-link,.sidebar .label,.sidebar small{color:var(--nb-ink);font-weight:800}
+.sidebar-brand-copy strong.brand-wordmark,.login-splash strong.brand-wordmark,.brand-wordmark{color:var(--nb-ink)!important;background:none!important;-webkit-text-fill-color:currentColor!important;text-shadow:3px 3px 0 var(--nb-yellow)!important;font-weight:800}
+.topbar{background:var(--nb-yellow)!important;min-height:66px;padding:12px 16px}
+.topbar .theme-toggle,.topbar .role-badge,.topbar .back-btn,.topbar .menu-toggle{background:var(--nb-white)!important;border-color:var(--nb-ink)!important;box-shadow:var(--nb-shadow-sm)!important}
+.card:before,.nav-box:before,.metric-item:before,.message-option:before,.theme-option:before{display:none!important}
+h1,h2,h3,h4,.value,.metric-item strong,.topbar-identity,.section-heading h3,.message-option-copy strong{color:var(--nb-ink)!important;text-shadow:2px 2px 0 var(--nb-yellow);font-weight:800}
+.sub,.muted,.card p,.section-heading p,.helper,.field-help,small{color:var(--text-muted)!important}
+input,select,textarea,.input,.field input,.field select,.field textarea{border:var(--nb-border)!important;border-radius:0!important;background:var(--nb-white)!important;box-shadow:3px 3px 0 var(--nb-ink)!important;min-height:44px}
+.btn,.btn.primary,.btn.block{background:var(--nb-yellow)!important;color:var(--nb-ink)!important;border-color:var(--nb-ink)!important;font-weight:800;text-transform:uppercase;letter-spacing:.04em}
+.btn.secondary{background:var(--nb-blue)!important;color:var(--nb-white)!important}.btn.danger,.btn.delete,.danger-btn{background:var(--nb-red)!important;color:var(--nb-white)!important}
+.status,.badge,.pill,.role-badge,.tool-status,.pairing-code,.pairing-code-result .pill,.online,.connected,.active,[class*=status]{border:2px solid var(--nb-ink)!important;border-radius:0!important;box-shadow:2px 2px 0 var(--nb-ink);background:var(--nb-green)!important;color:var(--nb-ink)!important;font-weight:800}
+.login-splash,.auth-card,.login-card,.auth-panel{background:var(--nb-yellow)!important;color:var(--nb-ink)!important;border:var(--nb-border)!important;box-shadow:var(--nb-shadow)!important}
+.login-splash .splash-mark,.login-splash .icon,.brand-photo{border:var(--nb-border)!important;box-shadow:var(--nb-shadow-sm)!important;background:var(--nb-white)}
+.login-splash .btn,#login-btn,#mobile-login-btn{background:var(--nb-blue)!important;color:var(--nb-white)!important}
+.metric-item:nth-child(3n+1),.stat-card.success,.status-card.success{background:var(--nb-green)!important}.metric-item:nth-child(3n+2),.stat-card.primary,.status-card.primary{background:var(--nb-blue)!important;color:var(--nb-white)}.metric-item:nth-child(3n),.stat-card.warning,.status-card.warning{background:var(--nb-yellow)!important}
+.progress,.progress-track,.meter-track,.bar-track{height:16px;border:2px solid var(--nb-ink)!important;background:var(--nb-white)!important;box-shadow:2px 2px 0 var(--nb-ink)}
+.progress-bar,.progress-fill,.meter-fill,.bar-fill{background:var(--nb-pink)!important}
+.pair-steps .pair-step.active span,.pair-step.active,.step.active{background:var(--nb-blue)!important;color:var(--nb-white)!important;border-color:var(--nb-ink)!important}
+.pairing-code-result,.pairing-visibility-note,.pairing-note,.notice,.alert{border:var(--nb-border)!important;background:var(--nb-pink)!important;color:var(--nb-ink)!important;box-shadow:var(--nb-shadow-sm)!important}
+.table-wrap,table,.data-table,.conversation-list,.chat-messages,.logs-list{border:var(--nb-border)!important;background:var(--nb-white)!important}
+th,.table-head,.conversation-header,.chat-header,.logs-header{background:var(--nb-blue)!important;color:var(--nb-white)!important;border-bottom:var(--nb-border)!important;font-weight:800}
+td,th,.conversation-item,.log-row,.message-row{border-color:rgba(13,13,13,.35)!important}
+.page-dashboard .bottom-navigation{border:var(--nb-border)!important;background:var(--nb-blue)!important;box-shadow:var(--nb-shadow)!important;backdrop-filter:none!important}.page-dashboard .bottom-navigation .nav-box{background:var(--nb-yellow)!important;border:var(--nb-border)!important;box-shadow:var(--nb-shadow-sm)!important}
+@media(max-width:760px){body{padding:12px 10px 28px!important}.app-shell{width:100%}.sidebar{position:fixed;z-index:20}.topbar{margin-bottom:14px}.card,.nav-box,.metric-item,.panel-shell,.tool-card{box-shadow:4px 4px 0 var(--nb-ink)!important}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;transition-duration:.01ms!important}}
+
+
+/* BILAL WEB VIP — RAPPER IDENTITY / CSS-ONLY SKIN
+   Preserve the supplied markup, selectors, JavaScript, API calls, auth, and routes. */
+:root {
+  --kathak-purple: #7b2cff;
+  --kathak-orange: #ff6b2c;
+  --kathak-cyan: #00d9ff;
+  --kathak-lime: #b8ff2c;
+  --kathak-pink: #ff3d9a;
+}
+
+/* Make the artist identity legible without changing the original DOM. */
+.auth-intro-brand,
+.auth-card .brand h2,
+#brand-title,
+#splash-title,
+.sidebar-brand-copy .brand-wordmark,
+.sidebar-brand-copy strong.brand-wordmark {
+  font-size: 0 !important;
+  letter-spacing: .08em !important;
+}
+.auth-intro-brand::after,
+.auth-card .brand h2::after,
+#brand-title::after,
+#splash-title::after,
+.sidebar-brand-copy .brand-wordmark::after,
+.sidebar-brand-copy strong.brand-wordmark::after {
+  content: "BILAL WEB VIP";
+  font-size: 1rem;
+  letter-spacing: .12em;
+}
+.auth-card .brand h2::after,
+#brand-title::after,
+#splash-title::after { font-size: 1em; }
+
+#brand-subtitle,
+#splash-tagline { font-size: 0 !important; }
+#brand-subtitle::after,
+#splash-tagline::after {
+  content: "VIP WEB TOOLS. POWERED BY BILAL.";
+  font-size: .72rem;
+  letter-spacing: .12em;
+  font-weight: 800;
+}
+
+body {
+  background-color: var(--nb-paper) !important;
+  background-image:
+    linear-gradient(rgba(13,13,13,.09) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(13,13,13,.09) 1px, transparent 1px),
+    radial-gradient(circle at 85% 8%, rgba(123,44,255,.18), transparent 24%),
+    radial-gradient(circle at 8% 88%, rgba(255,61,154,.14), transparent 26%) !important;
+  background-size: 28px 28px, 28px 28px, auto, auto !important;
+}
+
+.auth-intro,
+.auth-card,
+.login-splash { position: relative; overflow: hidden; }
+.auth-intro::after,
+.auth-card::after,
+.login-splash::after {
+  content: "BILAL WEB VIP / LIVE SESSION";
+  position: absolute;
+  right: 14px;
+  bottom: 12px;
+  padding: 5px 8px;
+  border: 2px solid var(--nb-ink);
+  background: var(--kathak-pink);
+  color: var(--nb-ink);
+  font-size: 10px;
+  font-weight: 900;
+  letter-spacing: .08em;
+  transform: rotate(-3deg);
+  box-shadow: 3px 3px 0 var(--nb-ink);
+}
+.auth-intro::before,
+.auth-card::before { border-color: var(--kathak-purple) !important; }
+
+/* Rotating accent blocks for a mixtape-poster feel. */
+.auth-intro-metric:nth-child(1) { background: var(--kathak-lime) !important; }
+.auth-intro-metric:nth-child(2) { background: var(--kathak-cyan) !important; }
+.auth-intro-metric { border: var(--nb-border) !important; box-shadow: var(--nb-shadow-sm) !important; }
+.auth-kicker { color: var(--kathak-purple) !important; font-weight: 900 !important; }
+.auth-live-dot { background: var(--kathak-pink) !important; box-shadow: 2px 2px 0 var(--nb-ink) !important; }
+
+.brand-photo { outline: 4px solid var(--kathak-orange); outline-offset: -7px; }
+.sidebar-brand-copy strong.brand-wordmark { text-shadow: 3px 3px 0 var(--kathak-pink) !important; }
+.sidebar-nav-link.active { background: var(--kathak-pink) !important; color: var(--nb-ink) !important; }
+.sidebar-nav-link.active::before { background: var(--kathak-lime) !important; }
+
+/* Color-code the rapper toolkit while retaining the panel's controls. */
+.btn:not(.secondary):not(.danger):not(:disabled),
+#login-btn, #mobile-login-btn { background: var(--kathak-orange) !important; }
+.btn.secondary { background: var(--kathak-purple) !important; }
+.btn.danger, .btn.delete, .danger-btn { background: var(--kathak-pink) !important; }
+.progress-bar, .progress-fill, .meter-fill, .bar-fill { background: var(--kathak-pink) !important; }
+
+@media (max-width: 760px) {
+  .auth-intro::after, .auth-card::after, .login-splash::after { font-size: 8px; right: 8px; bottom: 8px; }
+}
